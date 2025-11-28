@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Dumitriu_Constantin_EB_lab5.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\RiskClassificationWebAPI\\RiskClassificationWebAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
